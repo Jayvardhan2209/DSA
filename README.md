@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Jayvardhan2209/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Jayvardhan2209/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Jayvardhan2209/DSA/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/Jayvardhan2209/DSA/tree/master/0567-permutation-in-string) |
 ## Greedy
 |  |
 | ------- |
@@ -65,4 +66,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Jayvardhan2209/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Jayvardhan2209/DSA/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/Jayvardhan2209/DSA/tree/master/0567-permutation-in-string) |
+## Hash Table
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/Jayvardhan2209/DSA/tree/master/0567-permutation-in-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/Jayvardhan2209/DSA/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
